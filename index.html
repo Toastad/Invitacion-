@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitacionnnnn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee:wght@400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+  <div class="celebration-layer" id="celebrationLayer" aria-hidden="true"></div>
+  <div class="heart-frame-layer" id="heartFrameLayer" aria-hidden="true"></div>
+
+  <main class="app" role="main">
+    <div class="layout-shell">
+      <aside class="side-gallery side-left" aria-label="Galeria izquierda">
+        <div class="image-slot">
+          <input class="slot-input" id="slotSpiderA" type="file" accept="image/*" />
+          <label class="slot-label" for="slotSpiderA">
+            <span class="slot-title">Spider-Man</span>
+            <span class="slot-hint">Sube una foto</span>
+          </label>
+          <img class="slot-preview" alt="Preview Spider-Man izquierda" hidden />
+        </div>
+
+        <div class="image-slot">
+          <input class="slot-input" id="slotKittyA" type="file" accept="image/*" />
+          <label class="slot-label" for="slotKittyA">
+            <span class="slot-title">Hello Kitty</span>
+            <span class="slot-hint">Sube una foto</span>
+          </label>
+          <img class="slot-preview" alt="Preview Hello Kitty izquierda" hidden />
+        </div>
+      </aside>
+
+      <section class="card" id="questionCard" aria-live="polite">
+        <p class="theme-badge">MI AMORRR</p>
+        <p class="intro">Te tengo una pregunta super importante 😝😝😝</p>
+        <h1 class="question">¿Te gustaria salir conmigo este 23 de julio a Porthos?</h1>
+
+        <div class="actions" id="actionsWrap">
+          <button class="btn btn-yes" id="yesBtn" type="button" aria-label="Aceptar invitacion">❤️ Si</button>
+          <button class="btn btn-no" id="noBtn" type="button" aria-label="Rechazar invitacion">🤭 No</button>
+        </div>
+
+        <p class="helper" id="helperText">Porfavor 🥺🥺🥺</p>
+        <p class="result" id="resultText" hidden></p>
+
+        <section class="final-love" id="finalLove" hidden>
+          <p class="final-message" id="finalMessage"></p>
+          <p class="final-date" id="finalDate"></p>
+          <p class="final-note" id="finalNote" hidden></p>
+
+          <div class="final-gallery">
+            <div class="image-slot compact">
+              <input class="slot-input" id="slotFinalA" type="file" accept="image/*" />
+              <label class="slot-label" for="slotFinalA">
+                <span class="slot-title">Spider Shot</span>
+                <span class="slot-hint">Agrega imagen</span>
+              </label>
+              <img class="slot-preview" alt="Preview final 1" hidden />
+            </div>
+
+            <div class="image-slot compact">
+              <input class="slot-input" id="slotFinalB" type="file" accept="image/*" />
+              <label class="slot-label" for="slotFinalB">
+                <span class="slot-title">Kitty Shot</span>
+                <span class="slot-hint">Agrega imagen</span>
+              </label>
+              <img class="slot-preview" alt="Preview final 2" hidden />
+            </div>
+
+            <div class="image-slot compact">
+              <input class="slot-input" id="slotFinalC" type="file" accept="image/*" />
+              <label class="slot-label" for="slotFinalC">
+                <span class="slot-title">Nuestra Foto</span>
+                <span class="slot-hint">Agrega imagen</span>
+              </label>
+              <img class="slot-preview" alt="Preview final 3" hidden />
+            </div>
+
+            <div class="image-slot compact">
+              <input class="slot-input" id="slotFinalD" type="file" accept="image/*" />
+              <label class="slot-label" for="slotFinalD">
+                <span class="slot-title">Recuerdo 4</span>
+                <span class="slot-hint">Agrega imagen</span>
+              </label>
+              <img class="slot-preview" alt="Preview final 4" hidden />
+            </div>
+
+            <div class="image-slot compact">
+              <input class="slot-input" id="slotFinalE" type="file" accept="image/*" />
+              <label class="slot-label" for="slotFinalE">
+                <span class="slot-title">Recuerdo 5</span>
+                <span class="slot-hint">Agrega imagen</span>
+              </label>
+              <img class="slot-preview" alt="Preview final 5" hidden />
+            </div>
+          </div>
+
+          <h3 class="big-love">TE AMO</h3>
+        </section>
+      </section>
+
+      <aside class="side-gallery side-right" aria-label="Galeria derecha">
+        <div class="image-slot">
+          <input class="slot-input" id="slotSpiderB" type="file" accept="image/*" />
+          <label class="slot-label" for="slotSpiderB">
+            <span class="slot-title">Spider-Man</span>
+            <span class="slot-hint">Sube una foto</span>
+          </label>
+          <img class="slot-preview" alt="Preview Spider-Man derecha" hidden />
+        </div>
+
+        <div class="image-slot">
+          <input class="slot-input" id="slotKittyB" type="file" accept="image/*" />
+          <label class="slot-label" for="slotKittyB">
+            <span class="slot-title">Hello Kitty</span>
+            <span class="slot-hint">Sube una foto</span>
+          </label>
+          <img class="slot-preview" alt="Preview Hello Kitty derecha" hidden />
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
